@@ -77,7 +77,7 @@ permalink: /conference-publication/
          <b>16. CMDiff: Cross Modality Guided Thermal Super-Resolution with Diffusion Models</b><br>
          Jiangcong Xu, <strong><b>Hui Li*</b></strong>, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo, Gulimila Kezierbieke, Xiaoning Song, Xiaojun Wu <br/>
          IEEE World Congress on Computational Intelligence 2026 (<b>IEEE/INNS IJCNN 2026</b>), 2026. <br/>
-         [paper][arxiv][<a href="https://github.com/xjcong404/CMDiff">code</a>]
+         [<a href="https://doi.org/10.1109/IJCNN69854.2026.11728971">paper</a>][arxiv][<a href="https://github.com/xjcong404/CMDiff">code</a>]
       </div>
    </div>
 
