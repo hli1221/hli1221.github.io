@@ -13,10 +13,10 @@ permalink: /conference-publication/
    <div class="publication media paperhi">
       <img src="{{ site.baseurl }}/images/conf/22-conf-crif.png" height="120" width="200" class="papericon">
       <div class="media-body">
-         <b>22. CRIF: Precision-Oriented Parallel Guidance for Controllable Referring Infrared and Visible Fusion</b><br>
+         <b>22. CRIF: Precision-Oriented Parallel Guidance for Controllable Referring Infrared and Visible Image Fusion</b><br>
          Kang Wang, Zhancheng Zhang, Lin Guo, zhongzhen sun, <strong><b>Hui Li</b></strong>, Xiaoning Song, Xiaoqing Luo* <br/>
          34th ACM International Conference on Multimedia (<b>ACM MM 2026</b>), 2026. <br/>
-         [paper][arxiv][code]
+         [<a href="https://doi.org/10.1145/3767308.3835278">paper</a>][arxiv][code]
       </div>
    </div> 
 
@@ -36,7 +36,7 @@ permalink: /conference-publication/
          <b>20. Text-Driven Fusion for Infrared and Visible Images: Achieving Image Scene Adaptation on Hyperbolic Space</b><br>
          Huan Kang, <strong><b>Hui Li</b></strong>, Tianyang Xu, Tao Zhou, Xiaojun Wu*, Josef Kittler <br/>
          Forty-third International Conference on Machine Learning (<b>ICML 2026</b>), 2026. <br/>
-         [<a href="https://openreview.net/forum?id=dyqFW9lJgQ">paper</a>][arxiv][<a href="https://github.com/Shaoyun2023/TEDFusion">code</a>]
+         [<a href="https://openreview.net/forum?id=dyqFW9lJgQ">paper</a>][<a href="https://arxiv.org/abs/2606.15104">arxiv</a>][<a href="https://github.com/Shaoyun2023/TEDFusion">code</a>]
       </div>
    </div> 
 
@@ -57,7 +57,7 @@ permalink: /conference-publication/
          <b>18. Beyond Strict Pairing: Arbitrarily Paired Training for High-Performance Infrared and Visible Image Fusion</b><br>
          Yanglin Deng, Tianyang Xu*, Chunyang Cheng, <strong><b>Hui Li</b></strong>, Xiao-jun Wu, Josef Kittler <br/>
          IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR 2026</b>), 2026: 12334-12343. <br/>
-         [<a href="https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Beyond_Strict_Pairing_Arbitrarily_Paired_Training_for_High-Performance_Infrared_and_CVPR_2026_paper.html">paper</a>][<a href="https://arxiv.org/abs/2603.21820">arxiv</a>][<a href="https://github.com/yanglinDeng/IVIF unpair">code</a>]
+         [<a href="https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Beyond_Strict_Pairing_Arbitrarily_Paired_Training_for_High-Performance_Infrared_and_CVPR_2026_paper.html">paper</a>][<a href="https://arxiv.org/abs/2603.21820">arxiv</a>][<a href="https://github.com/yanglinDeng/IVIF_unpair">code</a>]
       </div>
    </div> 
 
@@ -67,14 +67,14 @@ permalink: /conference-publication/
          <b>17. DTS2: A Decoupled Two-Stage Semantic Alignment Framework for Nighttime Infrared and Visible Image Fusion</b><br>
          Ziyang Liu, <strong><b>Hui Li*</b></strong>, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo, Gulimila Kezierbieke, Xiaoning Song, Xiaojun Wu <br/>
          IEEE International Conference on Multimedia and Expo 2026 (<b>ICME 2026</b>), 2026. <br/>
-         [<a href="https://doi.org/10.1109/ICME66108.2026.11791720">paper</a>][arxiv][<a href="https://github.com/Vegetvigbird/DTS2">code</a>]
+         [<a href="https://doi.org/10.1109/ICME66108.2026.11791720">paper</a>][<a href="https://arxiv.org/abs/2612.25844">arxiv</a>][<a href="https://github.com/Vegetvigbird/DTS2">code</a>]
       </div>
    </div>
 
    <div class="publication media paperhi">
       <img src="{{ site.baseurl }}/images/conf/16-conf-cmdiff.png" height="120" width="200" class="papericon">
       <div class="media-body">
-         <b>16. CMDiff: Cross Modality Guided Thermal Super-Resolution with Diffusion Models</b><br>
+         <b>16. CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models</b><br>
          Jiangcong Xu, <strong><b>Hui Li*</b></strong>, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo, Gulimila Kezierbieke, Xiaoning Song, Xiaojun Wu <br/>
          IEEE World Congress on Computational Intelligence 2026 (<b>IEEE/INNS IJCNN 2026</b>), 2026. <br/>
          [<a href="https://doi.org/10.1109/IJCNN69854.2026.11728971">paper</a>][arxiv][<a href="https://github.com/xjcong404/CMDiff">code</a>]
@@ -113,7 +113,7 @@ permalink: /conference-publication/
       <b>13. MambaGuard: A CLIP-Mamba Approach for OOD Generated Image Detection</b><br>
       Xinchang Wang, Yuechen Zhang, Zihao Guo, Wenyao Qiu, Chunyang Cheng, <strong><b>Hui Li*</b></strong> <br/>
       Chinese Conference on Pattern Recognition and Computer Vision (<b>PRCV 2025</b>). 02 January 2026, Lecture Notes in Computer Science, vol 16275. Springer, Singapore. . <br/>
-      [<a href="hhttps://doi.org/10.1007/978-981-95-5699-1_25">paper</a>][arxiv][<a href="https://github.com/RainNight11/MambaGuard">code</a>]
+      [<a href="https://doi.org/10.1007/978-981-95-5699-1_25">paper</a>][arxiv][<a href="https://github.com/orangecc7/MambaGuard">code</a>]
    </div>
 </div>  
 
@@ -139,7 +139,7 @@ permalink: /conference-publication/
       <b>11. IFFusion: Illumination-free Fusion Network for Infrared and Visible Images</b><br>
       Chengcheng Song, <strong><b>Hui Li</b></strong>, Tianyang Xu, Zeyang Zhang, and Xiao-Jun Wu* <br/>
       The 27th International Conference on Pattern Recognition (<b>ICPR 2024</b>), December 01-05, 2024, Kolkata, India. <br/>
-      [<a href="https://doi.org/10.1007/978-3-031-78169-8_4">paper</a>][arxiv][<a href="https://github.com/song-chengcheng/IFFusion">code</a>]
+      [<a href="https://doi.org/10.1007/978-3-031-78169-8_4">paper</a>][arxiv][<a href="https://github.com/sucvcent/IFFusion">code</a>]
    </div>
 </div>  
 
@@ -182,7 +182,7 @@ permalink: /conference-publication/
 <div class="publication media paperhi">
    <img src="{{ site.baseurl }}/images/conf/7-conf-d2lrr.png" height="120" width="200" class="papericon">
    <div class="media-body">
-	   <b>7. D2-LRR: A Medical Image Fusion Method based on Dual-decomposed MDLatLRR</b><br>
+	   <b>7. D2-LRR: A Dual-Decomposed MDLatLRR Approach for Medical Image Fusion</b><br>
    	Xu Song, Tianyu Shen, <strong><b>Hui Li*</b></strong>, Xiao-Jun Wu <br/>
 	   International Conference on Machine Vision, Image Processing & Imaging Technology (<b>MVIPIT 2023</b>), 24 September 2023, Hangzhou, Zhejiang, China. <br/>
    	[<a href="https://doi.org/10.1109/MVIPIT60427.2023.00010">paper</a>][<a href="https://arxiv.org/abs/2206.15179">arxiv</a>][<a href="https://github.com/songxujay/MDLatLRRv2">code</a>]
@@ -193,10 +193,10 @@ permalink: /conference-publication/
 <div class="publication media paperhi">
    <img src="{{ site.baseurl }}/images/conf/6-conf-res2net.png" height="120" width="200" class="papericon">
    <div class="media-body">
-	   <b>6. Res2NetFuse: A Fusion Method for Infrared and Visible Images</b><br>
+	   <b>6. Res2NetFuse: A Novel Res2Net-based Fusion Method for Infrared and Visible Images</b><br>
    	Xu Song, Yongbiao Xiao, <strong><b>Hui Li*</b></strong>, Xiao-Jun Wu, Jun Sun, Valsile Palade <br/>
 	   International Conference on Machine Vision, Image Processing & Imaging Technology (<b>MVIPIT 2023</b>), 24 September 2023, Hangzhou, Zhejiang, China. <br/>
-   	[<a href="https://doi.org/10.1109/MVIPIT60427.2023.00009">paper</a>][<a href="">arxiv</a>][<a href="https://github.com/songxujay/Res2NetFuse">code</a>]
+   	[<a href="https://doi.org/10.1109/MVIPIT60427.2023.00009">paper</a>][arxiv][<a href="https://github.com/songxujay/Res2NetFuse">code</a>]
    </div>
 </div>
 
