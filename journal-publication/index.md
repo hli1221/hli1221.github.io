@@ -48,7 +48,7 @@ permalink: /journal-publication/
       <b>41. Depth-Nutrition: A Novel Food Nutrition Prediction Framework Guided by Deconstruction of Physical Features</b><br>
       Guanhua Qiao, Chunyang Cheng, Zhongwei Shen, Jinlin Zhu*, <strong><b>Hui Li*</b></strong>, Xiaojun Wu<br/>
       IEEE Transactions on Multimedia (<b>TMM</b>), 29 April, 2026. <br/>
-      [<a href="https://doi.org/10.1109/TMM.2026.3688390">paper</a>][arxiv][code]
+      [<a href="https://doi.org/10.1109/TMM.2026.3688390">paper</a>][arxiv][<a href="https://github.com/Qiao-gh/Depth-Nutrition">code</a>]
    </div>
 </div>
 
@@ -58,7 +58,7 @@ permalink: /journal-publication/
       <b>40. A Color Information Driven Collaborative Training of Dual Task Parallel Network for Visible and Thermal Infrared Image Fusion and Saliency Object Detection</b><br>
       Zeyang Zhang, <strong><b>Hui Li</b></strong>, Tianyang Xu, Xiaojun Wu*, Muhammad, Josef Kittler <br/>
       International Journal of Computer Vision (<b>IJCV</b>), Volume 134 (5), article number 227, (2026). <br/>
-      [<a href="https://doi.org/10.1007/s11263-026-02793-4">paper</a>][arxiv][<a href=" https://github.com/Yukarizz/CRTFS">code</a>]
+      [<a href="https://doi.org/10.1007/s11263-026-02793-4">paper</a>][arxiv][<a href="https://github.com/Yukarizz/CRTFS">code</a>]
    </div>
 </div>
 
@@ -68,7 +68,7 @@ permalink: /journal-publication/
       <b>39. Full-combination Contrastive Learning for Multi-view Clustering</b><br>
       Cheng Ma, Zhe Chen*, Heng Liu, <strong><b>Hui Li</b></strong>, Tianyang Xu <br/>
       Pattern Recognition (<b>PR</b>). Volume 174, June 2026, 112951. <br/>
-      [<a href="https://doi.org/10.1016/j.patcog.2025.112951">paper</a>][arxiv][<a href="https://github.com/chenzhe207/FCMVC">code</a>]
+      [<a href="https://doi.org/10.1016/j.patcog.2025.112951">paper</a>][arxiv][code unavailable]
    </div>
 </div>
 
@@ -88,7 +88,7 @@ permalink: /journal-publication/
       <b>37. BusReF: Infrared-visible images registration and fusion focus on reconstructible area using one set of features</b><br>
       Zeyang Zhang, <strong><b>Hui Li</b></strong>, Tianyang Xu, Xiaojun Wu*, Congcong Bian, Josef Kittler <br/>
       ACM Transactions on Multimedia Computing, Communications and Applications (<b>ACM TOMM</b>), 2026, Volume 22, Issue 1, Pages 1-19. <br/>
-      [<a href="https://doi.org/10.1145/3773769">paper</a>][arxiv][<a href="https://github.com/Yukarizz/BusReF">code</a>]
+      [<a href="https://doi.org/10.1145/3773769">paper</a>][<a href="https://arxiv.org/abs/2401.00285">arxiv</a>][<a href="https://github.com/Yukarizz/BusReF">code</a>]
    </div>
 </div>
 
@@ -126,7 +126,7 @@ permalink: /journal-publication/
       <b>34. SMLNet: A SPD Manifold Learning Network for Infrared and Visible Image Fusion</b><br>
       Huan Kang, <strong><b>Hui Li</b></strong>, Tianyang Xu, Xiao-Jun Wu*, Rui Wang, Chunyang Cheng, Josef Kittler <br/>
       International Journal of Computer Vision (<b>IJCV</b>), Volume 133, pages 8642–8663, (2025). <br/>
-      [<a href="https://doi.org/10.1007/s11263-025-02578-1">paper</a>][arxiv][<a href="https://github.com/Shaoyun2023">code</a>]
+      [<a href="https://doi.org/10.1007/s11263-025-02578-1">paper</a>][arxiv][<a href="https://github.com/Shaoyun2023/SMLNet">code</a>]
    </div>
 </div> 
 
@@ -206,7 +206,7 @@ permalink: /journal-publication/
       <b>26. Deep Discriminative Multi-view Clustering</b><br>
       Zhe Chen, Xiao-Jun Wu*, Tianyang Xu, <strong><b>Hui Li</b></strong>, Josef Kittler <br/>
       IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), 13 February 2025, Early Access. <br/>
-      [<a href="https://doi.org/10.1109/TCSVT.2025.3541928">paper</a>][arxiv][code]
+      [<a href="https://doi.org/10.1109/TCSVT.2025.3541928">paper</a>][arxiv][<a href="https://github.com/chenzhe207/DDMvC">code</a>]
    </div>
 </div> 
 
@@ -252,7 +252,7 @@ permalink: /journal-publication/
       <b>22. Multi-layer multi-level comprehensive learning for deep multi-view clustering</b><br>
       Zhe Chen, Xiao-Jun Wu*, Tianyang Xu, <strong><b>Hui Li</b></strong>, Josef Kittler<br/>
       Information Fusion (<b>InfFus</b>), Volume 116, April 2025, 102785. <br/>
-      [<a href="https://doi.org/10.1016/j.inffus.2024.102785">paper</a>][arxiv][code]
+      [<a href="https://doi.org/10.1016/j.inffus.2024.102785">paper</a>][arxiv][<a href="https://github.com/chenzhe207/3MC">code</a>]
    </div>
 </div> 
 
@@ -369,7 +369,7 @@ permalink: /journal-publication/
 	   <b>11. Exploring fusion strategies for accurate RGBT visual object tracking</b><br>
    	Zhangyong Tang, Tianyang Xu, <strong><b>Hui Li</b></strong>, Xiao-Jun Wu*, Xue-Feng Zhu, Josef Kittler <br/>
 	   Information Fusion (<b>InfFus</b>), Volume: 99, November 2023, 101881. <br/>
-   	[<a href="https://doi.org/10.1016/j.inffus.2023.101881">paper</a>][<a href="https://arxiv.org/abs/2201.08673">arxiv</a>][<a href="https://github.com/Zhangyong-Tang/DFAT">code</a>]
+   	[<a href="https://doi.org/10.1016/j.inffus.2023.101881">paper</a>][<a href="https://arxiv.org/abs/2201.08673">arxiv</a>][<a href="https://github.com/Zhangyong-Tang/DFAT-Information-Fusion2023">code</a>]
    </div>
 </div>  
 
