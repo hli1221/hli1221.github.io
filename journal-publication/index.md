@@ -68,7 +68,7 @@ permalink: /journal-publication/
       <b>39. Full-combination Contrastive Learning for Multi-view Clustering</b><br>
       Cheng Ma, Zhe Chen*, Heng Liu, <strong><b>Hui Li</b></strong>, Tianyang Xu <br/>
       Pattern Recognition (<b>PR</b>). Volume 174, June 2026, 112951. <br/>
-      [<a href="https://doi.org/10.1016/j.patcog.2025.112951">paper</a>][arxiv][code unavailable]
+      [<a href="https://doi.org/10.1016/j.patcog.2025.112951">paper</a>][arxiv][code]
    </div>
 </div>
 
