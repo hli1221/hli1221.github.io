@@ -11,7 +11,7 @@ permalink: /journal-publication/
 <div class="papers-container papers-selected">
 
 <div class="publication media paperhi">
-   <img src="{{ site.baseurl }}/images/journal/0-journal.png" height="120" width="200" class="papericon">
+   <img src="{{ site.baseurl }}/images/journal/45-journal-sdce.png" height="120" width="200" class="papericon">
    <div class="media-body">
       <b>45. Shallow-deep bidirectional collaborative enhancement for infrared and visible image fusion</b><br>
       Zhijia Ding, <strong><b>Hui Li*</b></strong>, Chunyang Cheng, Zhongwei Shen, Xiaoning Song, Xiaoqing Luo <br/>
