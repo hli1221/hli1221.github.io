@@ -6,6 +6,23 @@ permalink: /journal-publication/
 
 [Back to Home]({{ site.baseurl }}/)
 
+### 2027
+
+<div class="papers-container papers-selected">
+
+<div class="publication media paperhi">
+   <img src="{{ site.baseurl }}/images/journal/0-journal.png" height="120" width="200" class="papericon">
+   <div class="media-body">
+      <b>45. Shallow-deep bidirectional collaborative enhancement for infrared and visible image fusion</b><br>
+      Zhijia Ding, <strong><b>Hui Li*</b></strong>, Chunyang Cheng, Zhongwei Shen, Xiaoning Song, Xiaoqing Luo <br/>
+      Infrared Physics &amp; Technology (<b>IPT</b>), Volume 161, March 2027, 107076. <br/>
+      [<a href="https://doi.org/10.1016/j.infrared.2026.107076">paper</a>][arxiv][code]
+   </div>
+</div>
+
+</div>
+
+
 ### 2026
 
 <div class="papers-container papers-selected">
